@@ -8,6 +8,7 @@ export const routes: Routes = [
         (m) => m.StudentDashboardComponent,
       ),
   },
+  
   {
     path: 'courses/:id',
     loadComponent: () =>
