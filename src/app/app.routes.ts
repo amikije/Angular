@@ -2,13 +2,13 @@ import { Routes } from '@angular/router';
 
 export const routes: Routes = [
   {
-    path: 'dashboard',
+      path: 'dashboard',
     loadComponent: () =>
       import('./features/student-dashboard/student-dashboard.component').then(
         (m) => m.StudentDashboardComponent,
       ),
   },
-  
+
   {
     path: 'courses/:id',
     loadComponent: () =>
