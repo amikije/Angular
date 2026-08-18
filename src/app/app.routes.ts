@@ -10,7 +10,7 @@ export const routes: Routes = [
   },
 
   {
-    path: 'courses/:id',
+    path:  'courses/:id',
     loadComponent: () =>
       import('./features/course-detail/course-detail.component').then(
         (m) => m.CourseDetailComponent,
